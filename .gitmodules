@@ -1,0 +1,12 @@
+[submodule "3rd-skills/caveman"]
+	path = 3rd-skills/caveman
+	url = https://github.com/JuliusBrussee/caveman.git
+[submodule "3rd-skills/softwarecopyright-skill"]
+	path = 3rd-skills/softwarecopyright-skill
+	url = https://github.com/Fokkyp/SoftwareCopyright-Skill.git
+[submodule "3rd-skills/andrej-karpathy-skills"]
+	path = 3rd-skills/andrej-karpathy-skills
+	url = https://github.com/multica-ai/andrej-karpathy-skills.git
+[submodule "3rd-skills/superpowers"]
+	path = 3rd-skills/superpowers
+	url = https://github.com/obra/superpowers.git
