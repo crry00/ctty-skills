@@ -1,0 +1,4 @@
+interface:
+  display_name: "Robot RL Project Manual"
+  short_description: "Generate robot RL codebase manuals"
+  default_prompt: "Use this skill to analyze a robot RL or deployment repository, generate a concept-selection checklist, then create a multi-file Chinese manual with source evidence."
